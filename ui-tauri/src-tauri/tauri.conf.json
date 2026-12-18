@@ -37,7 +37,7 @@
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDM1NzQzRDlDNEJEMTAwMUIKUldRYkFORkxuRDEwTmV0TG9BYzhXb2xqd0hrT08xZjlDa0JZaGovWm1UR3ZHOHJmSFkzcEl2dlUK",
       "endpoints": [
-        "https://github.com/coconilu/localmap/releases/latest/download/latest.json"
+        "https://github.com/coconilu-home/local-map/releases/latest/download/latest.json"
       ]
     }
   }

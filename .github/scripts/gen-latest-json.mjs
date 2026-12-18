@@ -10,7 +10,7 @@ if (!tag) {
   process.exit(1);
 }
 
-const repo = process.env.GITHUB_REPOSITORY ?? "coconilu/localmap";
+const repo = process.env.GITHUB_REPOSITORY ?? "coconilu-home/local-map";
 const nsisDir = "ui-tauri/src-tauri/target/release/bundle/nsis";
 const version = JSON.parse(fs.readFileSync("ui-tauri/package.json", "utf8")).version;
 
